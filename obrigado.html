@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- =====================================================================
+     [QH4 SLOT 1] GOOGLE TAG MANAGER (HEAD): mesmo código da index.html
+     ===================================================================== -->
+<!-- [QH4 SLOT 2] VERIFICAÇÕES DE DOMÍNIO (se houver) -->
+<!-- [QH4 SLOT 3] META PIXEL DIRETO (só se NÃO usar GTM) -->
+<!-- [QH4 SLOT 4] GTAG GOOGLE ADS / GA4 DIRETO (só se NÃO usar GTM) -->
+<meta name="theme-color" content="#a61e22">
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>Recebemos seu contato | Marmoraria Real</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+.pag{min-height:100svh;display:grid;place-items:center;padding:2rem 1.25rem;background:var(--pedra);text-align:center}
+.pag__box{max-width:34rem}
+.pag__logo{width:120px;margin:0 auto 2.5rem}
+.pag__los{width:54px;height:54px;margin:0 auto 1.8rem;border:2px solid var(--ouro);border-radius:8px;transform:rotate(45deg);display:grid;place-items:center}
+.pag__los span{transform:rotate(-45deg);color:var(--real);font-size:1.3rem}
+.pag h1{font-size:clamp(2rem,5vw,3rem);margin-bottom:1rem}
+.pag p{color:var(--veio);font-size:1.1rem}
+.pag .btn{margin-top:1rem}
+.pag__barra{height:3px;background:var(--pedra-2);border-radius:3px;overflow:hidden;margin:1.8rem auto 0;max-width:16rem}
+.pag__barra span{display:block;height:100%;width:0;background:var(--ouro);animation:enche 3s linear forwards}
+@keyframes enche{to{width:100%}}
+</style>
+</head>
+<body>
+<!-- [QH4 SLOT 5] GTM NOSCRIPT: mesmo código da index.html, logo após o <body> -->
+<main class="pag">
+  <div class="pag__box">
+    <img class="pag__logo" src="assets/img/logo-marmoraria-real.webp" alt="Marmoraria Real" width="600" height="405">
+    <div class="pag__los" aria-hidden="true"><span>✓</span></div>
+    <h1>Recebemos seu contato</h1>
+    <p>Estamos abrindo o WhatsApp do consultor da sua região com as suas informações. É só enviar a mensagem.</p>
+    <div class="pag__barra" aria-hidden="true"><span></span></div>
+    <a class="btn btn--real" id="irWa" href="#">Abrir o WhatsApp agora</a>
+    <p style="margin-top:1.5rem;font-size:.95rem"><a href="index.html">Voltar ao site</a></p>
+  </div>
+</main>
+<script src="assets/js/tracking.js"></script>
+<script>
+(function(){
+  var C=window.QH4_CONFIG, d=null;
+  try{d=JSON.parse(sessionStorage.getItem("qh4_wa")||"null");}catch(e){}
+  if(!d){var r=new URLSearchParams(location.search).get("r");d={numero:C.whatsapp[r]||C.whatsapp.principal,msg:C.thankYouMsg};}
+  var url=window.qh4WaUrl(d.numero,d.msg);
+  document.getElementById("irWa").href=url;
+  window.qh4Track("thank_you_view",{});
+  /* ==================================================================
+     [QH4 SLOT 8] CONVERSÃO DA PÁGINA DE OBRIGADO
+     Se usar gtag direto, descomente e troque o rótulo:
+     // gtag('event','conversion',{send_to:'AW-XXXXXXXXX/XXXXXXXXXXX'});
+     Se usar Pixel direto: // fbq('track','Lead');
+     Com GTM: use o evento thank_you_view do dataLayer como gatilho.
+     ================================================================== */
+  setTimeout(function(){try{sessionStorage.removeItem("qh4_wa");}catch(e){}location.href=url;},C.redirectDelayMs);
+})();
+</script>
+<!-- [QH4 SLOT 6] SCRIPTS DE TERCEIROS -->
+<script src="https://app-validacao-lp-sapp-validacao-lp.vercel.app/api/t" data-lp="lp-marmoraria-real" defer></script>
+</body>
+</html>
