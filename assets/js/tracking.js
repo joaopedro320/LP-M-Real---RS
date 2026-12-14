@@ -4,13 +4,12 @@
    Tudo que muda entre clientes fica AQUI. Não precisa mexer no main.js.
 
    - whatsapp: números no formato 55 + DDD + número, só dígitos.
-     O formulário escolhe o número pela região da obra:
-       serra       -> Serra Gaúcha (atendimento do João)
-       portoAlegre -> Porto Alegre e região metropolitana (atendimento do Robson)
-       litoral     -> Litoral gaúcho
-       outra       -> Outras regiões
-     >>> PENDÊNCIA: confirmar com a Rebecca de quem é cada número.
-         Briefing: (51) 99685-7305 e (51) 99982-8020 (João Carlos).
+     O formulário escolhe o número pela região da obra (serra, portoAlegre,
+     litoral, outra); se a região não tiver número, usa o principal.
+     São 2 LPs:
+       /              -> LP principal: todos os contatos em (51) 99685-7305
+       /porto-alegre/ -> LP Porto Alegre e região: todos em (51) 99982-8020
+                         (sobrescrito no próprio porto-alegre/index.html)
    - webhookUrl: URL do Google Apps Script (deixe "" se não tiver).
        Com webhook: envia os dados, abre obrigado.html e redireciona
        pro WhatsApp com a mensagem padrão de "acabei de preencher".
@@ -22,12 +21,14 @@ window.QH4_CONFIG = {
   lp: "lp-marmoraria-real",
   whatsapp: {
     principal: "5551996857305",
-    serra: "5551999828020",
+    serra: "5551996857305",
     portoAlegre: "5551996857305",
     litoral: "5551996857305",
     outra: "5551996857305"
   },
   webhookUrl: "",
+  imgBase: "assets/img/",          // a LP /porto-alegre/ usa "/assets/img/"
+  obrigadoUrl: "obrigado.html",    // a LP /porto-alegre/ usa "/obrigado.html"
   defaultMsg: "Olá! Vim pelo site da Marmoraria Real e gostaria de conversar sobre um projeto.",
   thankYouMsg: "Olá, acabei de preencher o formulário no site. Aguardo mais informações.",
   redirectDelayMs: 3000,

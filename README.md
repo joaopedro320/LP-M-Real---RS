@@ -7,7 +7,9 @@ HTML, CSS e JS puros, sem build. Pronta para subir na Vercel (plano gratuito) ou
 
 ```
 M Marmoraria Real/
-├── index.html            LP principal
+├── index.html            LP principal (todas as regiões) -> WhatsApp (51) 99685-7305
+├── porto-alegre/
+│   └── index.html        LP Porto Alegre, região metropolitana e litoral -> WhatsApp (51) 99982-8020
 ├── obrigado.html         página de obrigado (dispara thank_you_view e redireciona pro WhatsApp)
 ├── 404.html              erro 404 personalizado
 ├── assets/
@@ -33,9 +35,10 @@ M Marmoraria Real/
 ## Pendências antes de publicar
 
 - [ ] **GTM / Pixel / gtag**: colar nos slots indicados (ver TRACKING-QH4.md).
-- [ ] **Números de WhatsApp por região** em `assets/js/tracking.js`. O briefing trouxe (51) 99685-7305 e (51) 99982-8020 (João Carlos). Configurei:
-      Serra Gaúcha → 99982-8020 (João) | Porto Alegre, litoral e outras → 99685-7305.
-      Confirmar com a Rebecca se 99685-7305 é o do Robson (a operação pediu Serra com o João e Porto Alegre com o Robson).
+- [x] **Números de WhatsApp** (definido pelo Thiago em 14/12/2026): são 2 LPs.
+      `/` → todos os contatos em (51) 99685-7305 (config em `assets/js/tracking.js`).
+      `/porto-alegre/` → todos os contatos em (51) 99982-8020 (sobrescrito no script logo após o tracking.js em `porto-alegre/index.html`),
+      sem a comunicação de localização da Serra Gaúcha.
 - [ ] **Link do perfil no Google** no botão "Ver avaliações no Google" (hoje aponta para uma busca no Google). Comentário `PENDÊNCIA` no index.html.
 - [ ] **Webhook do Apps Script** (opcional) em `tracking.js > webhookUrl`. Sem webhook, o formulário manda a mensagem completa direto pro WhatsApp.
 - [ ] **Domínio/canonical**: está `https://www.marmorariareal.com.br/`. Se a LP for para outro endereço, trocar canonical, og:url, og:image, JSON-LD, robots.txt e sitemap.xml.

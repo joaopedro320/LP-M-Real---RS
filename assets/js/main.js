@@ -4,7 +4,7 @@
   var CFG = window.QH4_CONFIG;
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
-  var IMG = "assets/img/";
+  var IMG = CFG.imgBase || "assets/img/";
 
   /* ------------------------------------------------------------------
      Dados da biblioteca de rochas
@@ -288,7 +288,7 @@
     window.qh4Track("generate_lead", { regiao: reg, fase: dados.fase, material: dados.material });
     var destino = { numero: numero, msg: CFG.webhookUrl ? CFG.thankYouMsg : msgCompleta };
     try { sessionStorage.setItem("qh4_wa", JSON.stringify(destino)); } catch (err) {}
-    var ir = function () { location.href = "obrigado.html?r=" + encodeURIComponent(reg); };
+    var ir = function () { location.href = (CFG.obrigadoUrl || "obrigado.html") + "?r=" + encodeURIComponent(reg) + "&n=" + numero; };
     if (CFG.webhookUrl) {
       fetch(CFG.webhookUrl, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(dados) })
         .then(ir, ir);
