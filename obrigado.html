@@ -50,7 +50,7 @@
 (function(){
   var C=window.QH4_CONFIG, d=null;
   try{d=JSON.parse(sessionStorage.getItem("qh4_wa")||"null");}catch(e){}
-  if(!d){var r=new URLSearchParams(location.search).get("r");d={numero:C.whatsapp[r]||C.whatsapp.principal,msg:C.thankYouMsg};}
+  if(!d){var q=new URLSearchParams(location.search),n=q.get("n"),r=q.get("r");d={numero:/^\d{12,13}$/.test(n||"")?n:(C.whatsapp[r]||C.whatsapp.principal),msg:C.thankYouMsg};}
   var url=window.qh4WaUrl(d.numero,d.msg);
   document.getElementById("irWa").href=url;
   window.qh4Track("thank_you_view",{});
