@@ -4,7 +4,12 @@
   var CFG = window.QH4_CONFIG;
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
-  var IMG = CFG.imgBase || "assets/img/";
+  /* Pasta das fotos: calculada a partir do próprio main.js (…/assets/js/ -> …/assets/img/),
+     funciona na raiz, em /porto-alegre/ ou em qualquer subpasta da hospedagem. */
+  var IMG = CFG.imgBase || (function () {
+    var s = document.currentScript || document.querySelector('script[src*="assets/js/main.js"]');
+    try { return new URL("../img/", s.src).href; } catch (e) { return "assets/img/"; }
+  })();
 
   /* ------------------------------------------------------------------
      Dados da biblioteca de rochas
