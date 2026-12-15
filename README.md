@@ -44,15 +44,23 @@ M Marmoraria Real/
 - [ ] **Domínio/canonical**: está `https://www.marmorariareal.com.br/`. Se a LP for para outro endereço, trocar canonical, og:url, og:image, JSON-LD, robots.txt e sitemap.xml.
 - [ ] Endereço completo da fábrica não veio no briefing. Se o cliente quiser, adicionar no JSON-LD (`address`) e no rodapé.
 
+## Vocabulário do cliente (alinhado em 12/2026)
+
+- "Rocha" ou "material", nunca "pedra".
+- "Cuba usinada", nunca "cuba esculpida".
+- "Espelho", nunca "frontão".
+- Nome completo do material, com iniciais maiúsculas (ex.: Quartzito Krystalus).
+- Medição "mediante agendamento"; região "Litoral Norte Gaúcho"; não dizer "maquinário italiano".
+
 ## Fonte do conteúdo
 
 Tudo veio do briefing (formulário Briefing + Site) e da ficha de onboarding do cliente. Nada foi inventado:
 - Fundação em 1995, pioneira na região, sucessão para a nova geração.
-- Fábrica em Bom Princípio, ~40 km de Caxias e ~80 km de Porto Alegre; atende Serra Gaúcha (Gramado, Canela, Nova Petrópolis), Porto Alegre e litoral esporadicamente (na LP: "sob consulta").
-- 12 colaboradores; serra ponte, politriz, 45° e maquinário italiano.
+- Fábrica em Bom Princípio, ~40 km de Caxias e ~80 km de Porto Alegre; atende Serra Gaúcha (Gramado, Canela, Nova Petrópolis), Porto Alegre e Litoral Norte Gaúcho (alinhado com o cliente).
+- 12 colaboradores; serra ponte, politriz, 45° e uma máquina de rebaixo italiano (o maquinário não é italiano).
 - Materiais e ambientes listados no briefing; destaque para quartzitos, dolomíticos, quartzo e importados (pedido do cliente).
-- Recursos técnicos (cuba esculpida/usinada, rebaixo americano, rebaixo italiano, saia ripada, torre de tomada oculta): assuntos que o cliente pediu para abordar.
-- Trabalham com amostras e compram a chapa conforme a venda; entrega sempre impermeabilizada com Bellinzoni; medições às terças e quintas.
+- Recursos técnicos (cuba usinada, rebaixo americano, rebaixo italiano, saia ripada, torre de tomada oculta): assuntos que o cliente pediu para abordar.
+- Trabalham com amostras e compram a chapa conforme a venda; entrega sempre impermeabilizada com Bellinzoni; medições mediante agendamento.
 - Nomes dos materiais e ambientes de cada foto vêm dos nomes dos arquivos enviados pelo cliente.
 - Textos de "família" (quartzito, dolomítico etc.) são características gerais de cada tipo de rocha, sem promessa de garantia.
 - **Sem depoimentos**: o cliente respondeu "disponível no Google", então a LP leva para o perfil em vez de reproduzir avaliações.
