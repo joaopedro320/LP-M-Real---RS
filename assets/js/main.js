@@ -20,29 +20,29 @@
     { id: "quartzitos", nome: "Quartzitos", sw: "#cfc6b8",
       desc: "Rocha natural de alta dureza, com boa resistência a riscos e ao calor do dia a dia. É a escolha para bancadas de cozinha, ilhas e áreas gourmet que recebem uso intenso.",
       traz: "Alta dureza, resistência a riscos e ao calor, desenho natural único em cada chapa" },
-    { id: "dolomiticos", nome: "Mármores dolomíticos", sw: "#ece9e4",
+    { id: "dolomiticos", nome: "Mármores Dolomíticos", sw: "#ece9e4",
       desc: "Mármores com alto teor de dolomita, mais duros e menos porosos que os mármores calcíticos. Mantêm a elegância dos veios do mármore com mais segurança no uso.",
       traz: "Veios elegantes, mais dureza que o mármore calcítico, ótimo para banheiros, lareiras e revestimentos" },
-    { id: "importados", nome: "Mármores importados", sw: "#1f1d1c",
-      desc: "Pedras de origem internacional, com cores e desenhos que não se encontram nas rochas nacionais. Viram a peça de destaque de um lavabo, de um painel ou de uma bancada.",
+    { id: "importados", nome: "Mármores Importados", sw: "#1f1d1c",
+      desc: "Rochas de origem internacional, com cores e desenhos que não se encontram nas rochas nacionais. Viram a peça de destaque de um lavabo, de um painel ou de uma bancada.",
       traz: "Cores intensas e desenhos marcantes para peças de destaque" },
     { id: "quartzo", nome: "Quartzo", sw: "#f6f5f2",
       desc: "Superfície compacta de quartzo, com cor uniforme e baixa porosidade. Fácil de limpar e de combinar, é indicada para quem quer um visual contínuo e manutenção simples. Evite apoiar panelas quentes direto na superfície.",
       traz: "Cor uniforme, baixa porosidade e limpeza fácil" },
-    { id: "naturais", nome: "Granitos, basaltos e travertinos", sw: "#8c7e6c",
+    { id: "naturais", nome: "Granitos, Basaltos e Travertinos", sw: "#8c7e6c",
       desc: "Rochas clássicas, cada uma com seu caráter: o granito pela resistência, o basalto pela textura e pela tradição gaúcha, o travertino pelos poros naturais e tons de terra.",
       traz: "Durabilidade, textura e aparência natural, inclusive em revestimentos" },
-    { id: "ultracompactas", nome: "Lâminas ultracompactas", sw: "#dcdad6",
+    { id: "ultracompactas", nome: "Lâminas Ultracompactas", sw: "#dcdad6",
       desc: "Placas de grande formato e baixa espessura, com alta resistência a manchas, riscos e calor. Permitem ilhas e painéis com visual contínuo.",
       traz: "Grandes formatos, alta resistência e visual contínuo" }
   ];
   var MATERIAIS = [
     { id: "kouros", fam: "quartzitos", nome: "Quartzito Kouros Escovado", fotos: ["quartzito-kouros-1", "quartzito-kouros-churrasqueira", "quartzito-kouros-2", "quartzito-kouros-escada"], amb: "Cozinha com ilha, churrasqueira, nicho e escada" },
-    { id: "krystalus", fam: "quartzitos", nome: "Quartzito Krystalus", fotos: ["quartzito-krystalus-2", "quartzito-krystalus-1"], amb: "Lavabo com cuba esculpida e iluminação que atravessa a pedra" },
+    { id: "krystalus", fam: "quartzitos", nome: "Quartzito Krystalus", fotos: ["quartzito-krystalus-2", "quartzito-krystalus-1"], amb: "Lavabo com cuba usinada e iluminação que atravessa a rocha" },
     { id: "montblanc", fam: "quartzitos", nome: "Quartzito Mont Blanc", fotos: ["quartzito-mont-blanc-2", "quartzito-mont-blanc-1", "quartzito-mont-blanc-lareira"], amb: "Cozinha, ilha e revestimento de lareira" },
     { id: "allure", fam: "quartzitos", nome: "Quartzito Allure", fotos: ["quartzito-allure-2", "quartzito-allure-1"], amb: "Revestimento de parede em hall e lavabo" },
     { id: "perla", fam: "quartzitos", nome: "Quartzito Perla Santana Escovado", fotos: ["quartzito-perla-santana-2", "quartzito-perla-santana-1"], amb: "Banheiro, bancada com cubas e revestimento" },
-    { id: "kalahari", fam: "quartzitos", nome: "Quartzito Kalahari", fotos: ["quartzito-kalahari"], amb: "Bancada de banheiro com frontão" },
+    { id: "kalahari", fam: "quartzitos", nome: "Quartzito Kalahari", fotos: ["quartzito-kalahari"], amb: "Bancada de banheiro com espelho" },
     { id: "calacata", fam: "dolomiticos", nome: "Dolomítico Branco Paraná Calacata", fotos: ["dolomitico-calacata-cozinha", "dolomitico-calacata-ilha", "dolomitico-calacata-sala"], amb: "Cozinha, ilha, sala com lareira e banheiro" },
     { id: "montecristo", fam: "dolomiticos", nome: "Dolomítico Branco Paraná Monte Cristo", fotos: ["dolomitico-monte-cristo-2", "dolomitico-monte-cristo-3", "dolomitico-monte-cristo-1"], amb: "Cozinha gourmet, ilha e bancadas" },
     { id: "albapietra", fam: "dolomiticos", nome: "Dolomítico Alba Pietra Escovado", fotos: ["dolomitico-alba-pietra-1", "dolomitico-alba-pietra-2"], amb: "Banheiros com bancada e revestimento de parede" },
@@ -50,13 +50,13 @@
     { id: "valentino", fam: "dolomiticos", nome: "Dolomítico Valentino", fotos: ["dolomitico-valentino-escada"], amb: "Escada" },
     { id: "nero", fam: "importados", nome: "Mármore Nero Marquina", fotos: ["nero-marquina-painel", "nero-marquina-1", "nero-marquina-cuba"], amb: "Painel de TV, mesa e lavabo" },
     { id: "guatemala", fam: "importados", nome: "Mármore Verde Guatemala", fotos: ["verde-guatemala-1", "verde-guatemala-2"], amb: "Lavabo com bancada e revestimento" },
-    { id: "armani", fam: "importados", nome: "Mármore Bronze Armani", fotos: ["marmore-bronze-armani"], amb: "Lavabo com cuba esculpida" },
+    { id: "armani", fam: "importados", nome: "Mármore Bronze Armani", fotos: ["marmore-bronze-armani"], amb: "Lavabo com cuba usinada" },
     { id: "qbranco", fam: "quartzo", nome: "Quartzo Branco", fotos: ["quartzo-branco-3", "quartzo-branco-1", "quartzo-branco-2"], amb: "Cozinha, ilha e bancadas de quarto e closet" },
     { id: "qcinza", fam: "quartzo", nome: "Quartzo Cinza", fotos: ["quartzo-cinza-1", "quartzo-cinza-2"], amb: "Bancada gourmet e banheiro" },
     { id: "saogabriel", fam: "naturais", nome: "Granito Preto São Gabriel", fotos: ["granito-sao-gabriel-escovado", "granito-sao-gabriel"], amb: "Cozinha, ilha e bancada gourmet" },
     { id: "basalto", fam: "naturais", nome: "Basalto Lixado", fotos: ["basalto-lixado-1", "basalto-lixado-2"], amb: "Revestimento de parede com lareira" },
     { id: "navona", fam: "naturais", nome: "Travertino Navona Bruto", fotos: ["travertino-navona-1", "travertino-navona-2"], amb: "Revestimento de lareira e sala" },
-    { id: "travertino", fam: "naturais", nome: "Travertino Escovado", fotos: ["travertino-escovado-cuba"], amb: "Lavabo com cuba esculpida e saia ripada" },
+    { id: "travertino", fam: "naturais", nome: "Travertino Escovado", fotos: ["travertino-escovado-cuba"], amb: "Lavabo com cuba usinada e saia ripada" },
     { id: "laminatto", fam: "ultracompactas", nome: "Laminatto Calacata Lugano", fotos: ["laminatto-calacata-lugano"], amb: "Ilha de cozinha" }
   ];
   var porId = {}; MATERIAIS.forEach(function (m) { porId[m.id] = m; });
@@ -139,7 +139,7 @@
     var lista = MATERIAIS.filter(function (m) { return m.fam === fid; });
     lista.forEach(function (m) {
       var b = document.createElement("button");
-      b.type = "button"; b.className = "bib__mat"; b.dataset.id = m.id; b.textContent = m.nome.replace(/^(Quartzito|Dolomítico|Mármore) /, "");
+      b.type = "button"; b.className = "bib__mat"; b.dataset.id = m.id; b.textContent = m.nome;
       b.addEventListener("click", function () { mostrarMaterial(m.id, true); });
       elLista.appendChild(b);
     });
