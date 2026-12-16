@@ -27,8 +27,7 @@ window.QH4_CONFIG = {
     outra: "5551996857305"
   },
   webhookUrl: "",
-  imgBase: "assets/img/",          // a LP /porto-alegre/ usa "/assets/img/"
-  obrigadoUrl: "obrigado.html",    // a LP /porto-alegre/ usa "/obrigado.html"
+  obrigadoUrl: "obrigado.html",    // a LP /porto-alegre/ usa "../obrigado.html"
   defaultMsg: "Olá! Vim pelo site da Marmoraria Real e gostaria de conversar sobre um projeto.",
   thankYouMsg: "Olá, acabei de preencher o formulário no site. Aguardo mais informações.",
   redirectDelayMs: 3000,
