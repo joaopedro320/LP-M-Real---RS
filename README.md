@@ -51,6 +51,10 @@ M Marmoraria Real/
 - "Espelho", nunca "frontão".
 - Nome completo do material, com iniciais maiúsculas (ex.: Quartzito Krystalus).
 - Medição "mediante agendamento"; região "Litoral Norte Gaúcho"; não dizer "maquinário italiano".
+- Dolomíticos sempre com "Mármore" antes (ex.: Mármore Dolomítico Valentino).
+- A lâmina é "Laminatto Carrara Lugano" (não "Calacata Lugano").
+- A escada em concreto do projeto Kouros não leva rocha: não usar como exemplo de escada revestida.
+- Ao mudar CSS/JS, subir o `?v=` nas tags `<link>`/`<script>` para não servir arquivo antigo em cache.
 
 ## Fonte do conteúdo
 
