@@ -37,17 +37,17 @@
       traz: "Grandes formatos, alta resistência e visual contínuo" }
   ];
   var MATERIAIS = [
-    { id: "kouros", fam: "quartzitos", nome: "Quartzito Kouros Escovado", fotos: ["quartzito-kouros-1", "quartzito-kouros-churrasqueira", "quartzito-kouros-2", "quartzito-kouros-escada"], amb: "Cozinha com ilha, churrasqueira, nicho e escada" },
+    { id: "kouros", fam: "quartzitos", nome: "Quartzito Kouros Escovado", fotos: ["quartzito-kouros-1", "quartzito-kouros-churrasqueira", "quartzito-kouros-2"], amb: "Cozinha com ilha, churrasqueira e nicho" },
     { id: "krystalus", fam: "quartzitos", nome: "Quartzito Krystalus", fotos: ["quartzito-krystalus-2", "quartzito-krystalus-1"], amb: "Lavabo com cuba usinada e iluminação que atravessa a rocha" },
     { id: "montblanc", fam: "quartzitos", nome: "Quartzito Mont Blanc", fotos: ["quartzito-mont-blanc-2", "quartzito-mont-blanc-1", "quartzito-mont-blanc-lareira"], amb: "Cozinha, ilha e revestimento de lareira" },
     { id: "allure", fam: "quartzitos", nome: "Quartzito Allure", fotos: ["quartzito-allure-2", "quartzito-allure-1"], amb: "Revestimento de parede em hall e lavabo" },
     { id: "perla", fam: "quartzitos", nome: "Quartzito Perla Santana Escovado", fotos: ["quartzito-perla-santana-2", "quartzito-perla-santana-1"], amb: "Banheiro, bancada com cubas e revestimento" },
     { id: "kalahari", fam: "quartzitos", nome: "Quartzito Kalahari", fotos: ["quartzito-kalahari"], amb: "Bancada de banheiro com espelho" },
-    { id: "calacata", fam: "dolomiticos", nome: "Dolomítico Branco Paraná Calacata", fotos: ["dolomitico-calacata-cozinha", "dolomitico-calacata-ilha", "dolomitico-calacata-sala"], amb: "Cozinha, ilha, sala com lareira e banheiro" },
-    { id: "montecristo", fam: "dolomiticos", nome: "Dolomítico Branco Paraná Monte Cristo", fotos: ["dolomitico-monte-cristo-2", "dolomitico-monte-cristo-3", "dolomitico-monte-cristo-1"], amb: "Cozinha gourmet, ilha e bancadas" },
-    { id: "albapietra", fam: "dolomiticos", nome: "Dolomítico Alba Pietra Escovado", fotos: ["dolomitico-alba-pietra-1", "dolomitico-alba-pietra-2"], amb: "Banheiros com bancada e revestimento de parede" },
-    { id: "monet", fam: "dolomiticos", nome: "Dolomítico Monet Supremo Escovado", fotos: ["dolomitico-monet-supremo-2", "dolomitico-monet-supremo-1"], amb: "Cozinha com ilha e bancada" },
-    { id: "valentino", fam: "dolomiticos", nome: "Dolomítico Valentino", fotos: ["dolomitico-valentino-escada"], amb: "Escada" },
+    { id: "calacata", fam: "dolomiticos", nome: "Mármore Dolomítico Branco Paraná Calacata", fotos: ["dolomitico-calacata-cozinha", "dolomitico-calacata-ilha", "dolomitico-calacata-sala"], amb: "Cozinha, ilha, sala com lareira e banheiro" },
+    { id: "montecristo", fam: "dolomiticos", nome: "Mármore Dolomítico Branco Paraná Monte Cristo", fotos: ["dolomitico-monte-cristo-2", "dolomitico-monte-cristo-3", "dolomitico-monte-cristo-1"], amb: "Cozinha gourmet, ilha e bancadas" },
+    { id: "albapietra", fam: "dolomiticos", nome: "Mármore Dolomítico Alba Pietra Escovado", fotos: ["dolomitico-alba-pietra-1", "dolomitico-alba-pietra-2"], amb: "Banheiros com bancada e revestimento de parede" },
+    { id: "monet", fam: "dolomiticos", nome: "Mármore Dolomítico Monet Supremo Escovado", fotos: ["dolomitico-monet-supremo-2", "dolomitico-monet-supremo-1"], amb: "Cozinha com ilha e bancada" },
+    { id: "valentino", fam: "dolomiticos", nome: "Mármore Dolomítico Valentino", fotos: ["dolomitico-valentino-escada"], amb: "Escada" },
     { id: "nero", fam: "importados", nome: "Mármore Nero Marquina", fotos: ["nero-marquina-painel", "nero-marquina-1", "nero-marquina-cuba"], amb: "Painel de TV, mesa e lavabo" },
     { id: "guatemala", fam: "importados", nome: "Mármore Verde Guatemala", fotos: ["verde-guatemala-1", "verde-guatemala-2"], amb: "Lavabo com bancada e revestimento" },
     { id: "armani", fam: "importados", nome: "Mármore Bronze Armani", fotos: ["marmore-bronze-armani"], amb: "Lavabo com cuba usinada" },
@@ -57,7 +57,7 @@
     { id: "basalto", fam: "naturais", nome: "Basalto Lixado", fotos: ["basalto-lixado-1", "basalto-lixado-2"], amb: "Revestimento de parede com lareira" },
     { id: "navona", fam: "naturais", nome: "Travertino Navona Bruto", fotos: ["travertino-navona-1", "travertino-navona-2"], amb: "Revestimento de lareira e sala" },
     { id: "travertino", fam: "naturais", nome: "Travertino Escovado", fotos: ["travertino-escovado-cuba"], amb: "Lavabo com cuba usinada e saia ripada" },
-    { id: "laminatto", fam: "ultracompactas", nome: "Laminatto Calacata Lugano", fotos: ["laminatto-calacata-lugano"], amb: "Ilha de cozinha" }
+    { id: "laminatto", fam: "ultracompactas", nome: "Laminatto Carrara Lugano", fotos: ["laminatto-carrara-lugano"], amb: "Ilha de cozinha" }
   ];
   var porId = {}; MATERIAIS.forEach(function (m) { porId[m.id] = m; });
   var famPorId = {}; FAMILIAS.forEach(function (f) { famPorId[f.id] = f; });
@@ -175,7 +175,7 @@
             visual: { claro: "calacata", escuro: "nero", natural: "navona" },
             pratico: { claro: "laminatto", escuro: "saogabriel", natural: "navona" } },
     escada: { resistencia: { claro: "valentino", escuro: "saogabriel", natural: "basalto" },
-              visual: { claro: "valentino", escuro: "kouros", natural: "basalto" },
+              visual: { claro: "valentino", escuro: "saogabriel", natural: "basalto" },
               pratico: { claro: "valentino", escuro: "saogabriel", natural: "basalto" } }
   };
   var ROT = { cozinha: "cozinha, ilha ou gourmet", banheiro: "banheiro ou lavabo", sala: "sala, lareira ou parede", escada: "escada, piso ou área externa",
@@ -208,20 +208,20 @@
 
   /* ---------------- Projetos ---------------- */
   var PROJ = [
-    ["dolomitico-monte-cristo-2", "Dolomítico Branco Paraná Monte Cristo", "cozinha", "a"],
+    ["dolomitico-monte-cristo-2", "Mármore Dolomítico Branco Paraná Monte Cristo", "cozinha", "a"],
     ["quartzito-krystalus-2", "Quartzito Krystalus", "banheiro", "b"],
-    ["dolomitico-valentino-escada", "Dolomítico Valentino", "escada", "b"],
+    ["dolomitico-valentino-escada", "Mármore Dolomítico Valentino", "escada", "b"],
     ["quartzito-kouros-1", "Quartzito Kouros Escovado", "cozinha", "c"],
     ["travertino-navona-1", "Travertino Navona Bruto", "sala", "c"],
     ["verde-guatemala-1", "Mármore Verde Guatemala", "banheiro", "c"],
     ["nero-marquina-painel", "Mármore Nero Marquina", "sala", "b"],
     ["travertino-escovado-cuba", "Travertino Escovado", "banheiro", "b"],
-    ["dolomitico-calacata-cozinha", "Dolomítico Branco Paraná Calacata", "cozinha", "a"],
+    ["dolomitico-calacata-cozinha", "Mármore Dolomítico Branco Paraná Calacata", "cozinha", "a"],
     ["basalto-lixado-1", "Basalto Lixado", "sala", "c"],
     ["quartzo-branco-3", "Quartzo Branco", "cozinha", "c"],
-    ["dolomitico-alba-pietra-1", "Dolomítico Alba Pietra Escovado", "banheiro", "c"],
-    ["dolomitico-monet-supremo-2", "Dolomítico Monet Supremo Escovado", "cozinha", "a"],
-    ["quartzito-kouros-escada", "Quartzito Kouros Escovado", "escada", "b"],
+    ["dolomitico-alba-pietra-1", "Mármore Dolomítico Alba Pietra Escovado", "banheiro", "c"],
+    ["dolomitico-monet-supremo-2", "Mármore Dolomítico Monet Supremo Escovado", "cozinha", "a"],
+    ["laminatto-carrara-lugano", "Laminatto Carrara Lugano", "cozinha", "b"],
     ["quartzito-mont-blanc-lareira", "Quartzito Mont Blanc", "sala", "b"],
     ["granito-sao-gabriel-escovado", "Granito Preto São Gabriel Escovado", "cozinha", "c"],
     ["quartzito-perla-santana-2", "Quartzito Perla Santana Escovado", "banheiro", "c"],
